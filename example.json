@@ -1,0 +1,34 @@
+{
+  "input": "data/original.wav",
+  "window_points": 2048,
+  "hop_points": 256,
+  "strength": 1.0,
+  "events": [
+    {
+      "reference_intervals": [
+        [
+          2.52,
+          2.76
+        ],
+        [
+          3.48,
+          3.78
+        ]
+      ],
+      "envelope": [
+        2.77,
+        2.825,
+        3.08,
+        3.4
+      ],
+      "low_envelope": [
+        2.79,
+        2.84,
+        2.99,
+        3.3
+      ],
+      "low_cutoff_hz": 700,
+      "low_attenuation_db": 12
+    }
+  ]
+}
